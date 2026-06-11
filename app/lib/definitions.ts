@@ -86,3 +86,13 @@ export type InvoiceForm = {
   amount: number;
   status: 'pending' | 'paid';
 };
+
+export type RoomForm = {
+  id: string; // Will be created by the database
+  room_number: string;
+  room_type: 'single' | 'double' | 'twin' | 'deluxe' | 'suite';
+  capacity: number;
+  price_per_night: number; // Stored in TZS
+  status: 'available' | 'occupied' | 'reserved' | 'maintenance';
+  created_at: string;
+};
